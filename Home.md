@@ -13,3 +13,5 @@ As listas encadeadas assemelham-se com os _arrays_ porém são diferentes. Ambas
 
 ### Árvores Binárias
 As árvores são otimas abstrações para um conjuto de dados que possuem alguem tipo de relação hierárquica entre si. Basicamente são compostas por um nó raiz, os nós internos e as folhas, que são nós que não possuiem filhos. Esse tipo de representação de dados possuem diversas finalidades, mas é especialmente importantes para realizar buscas de forma mais otimizada. As Árvores binárias de busca são regidas pelo fato de que os nós filho a esquerda da raíz possuem sempre um valor menor que o da raíz, já os da direita valores maiores. Essa regra diminui a complexidade da busca por algum elemento dentro da estrutura, o que é extremamente relevante quando se lida com centenas de milhares de dados.
+
+OBS: Os códigos dos exercícios tratados nesse workshop estão presentes na pasta src desse repositório
