@@ -1,0 +1,15 @@
+## No contexto geral, qual a importância de cada tipo de estrutura de dados citada na apresentação no dia a dia dos programadores?
+
+As estruturas de dados resultam da abstração de objetos da vida real para sua modelagem e implementação em programação. Essa modelagem permite que os desenvolvedores extraiam desses objetos suas características mais importantes para auxiliar no gerenciamento e manueseio de dados, de forma que esse manuseio se dê de uma forma mais segura, pois é restito pelo comportamento de cada classe, e também de forma mais otimizada.
+
+### Filas e Pilhas
+Essas classes são especialmente úteis quando se deseja manusear dados que se comportam no padrão LIFO (_Last In First Out_) para pilhas e FIFO (_First In First Out_) para filas. Como dito anteriormente os métodos push() e pop() dessas classes garantem que os dados serão manuseados obedecendo o padrão equivalente à classe a que pertencem.
+
+### HashTable
+As HashTables são úteis quando se deseja com entidades únicas e individuais que possuem algum valor associado a elas. Essas entidades são representadas pelas chaves _key_ enquando os valores pelo _value_. Dessa forma sempre que se deseja manipular valores de cada entidade basta informar sua chave e fazer a alteração. É uma forma mais organizada, segura  e instintiva de trabalhar com esses tipos de dados do que seria com um _array_. As chaves e valores são objetos, logo podem ser _String_, _Integer_, etc.
+
+### LinkedList
+As listas encadeadas assemelham-se com os _arrays_ porém são diferentes. Ambas servem para guardar uma série de dados de um único tipo, porém diferente do _array_ uma lista encadeada não possui um tamanho fixo, ou seja, ela pode aumentar ou diminuir dependendo da quantidade de elementos que  entram e saem da lista, essa versatilidade permite que não seja necessário definir um tamanho para alista como é necessário para o _array_. Além disso, devido a forma como é implementada o espaço de memória ocupado pela _LinkedList_ não é continuo, cada elemento ocupa um espaço de mamória de forma não sequencial. Por isso a LinkedList faz um uso da memória mais otimizado e versatil do que um _array_ convencional. Por outro lado, isso significa que não é possivel realizar um acesso direto aos elementos da lista encadeada, já que os mesmo estão "espalhados" pela memória principal do computador, e isso traz um custo de performance na hora de buscar por elementos.
+
+### Árvores Binárias
+As árvores são otimas abstrações para um conjuto de dados que possuem alguem tipo de relação hierárquica entre si. Basicamente são compostas por um nó raiz, os nós internos e as folhas, que são nós que não possuiem filhos. Esse tipo de representação de dados possuem diversas finalidades, mas é especialmente importantes para realizar buscas de forma mais otimizada. As Árvores binárias de busca são regidas pelo fato de que os nós filho a esquerda da raíz possuem sempre um valor menor que o da raíz, já os da direita valores maiores. Essa regra diminui a complexidade da busca por algum elemento dentro da estrutura, o que é extremamente relevante quando se lida com centenas de milhares de dados.
